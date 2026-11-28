@@ -1,0 +1,30 @@
+name: Build
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: docker compose config --quiet
+      - run: docker compose up -d --build --wait
+        env:
+          APP_PORT: 18080
+      - run: |
+          curl --fail --silent http://127.0.0.1:18080/healthz
+          curl --fail --silent http://127.0.0.1:18080/ | grep -F ArtyGebra
+      - if: always()
+        run: docker compose down
+        env:
+          APP_PORT: 18080
