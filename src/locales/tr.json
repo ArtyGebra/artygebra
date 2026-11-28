@@ -1,0 +1,183 @@
+{
+  "meta": {
+    "name": "Türkçe"
+  },
+  "app": {
+    "name": "ArtyGebra",
+    "description": "Görüntüleri GeoGebra için Penrose döşemelerine dönüştürün.",
+    "privacy": "Bu cihazda işlenir",
+    "format": "P3 Penrose · GeoGebra"
+  },
+  "upload": {
+    "title": "Görüntüden Penrose’a",
+    "hint": "Bir görüntü bırakın, yapıştırın veya seçin.",
+    "button": "Görüntü seç",
+    "limits": "PNG / JPG / JPEG · en fazla {size} MB"
+  },
+  "settings": {
+    "title": "Ayarlar",
+    "close": "Ayarları kapat",
+    "reset": "Varsayılanları geri yükle",
+    "appearance": "Görünüm",
+    "theme": "Tema",
+    "dark": "Koyu",
+    "light": "Açık",
+    "language": "Dil",
+    "image": "Görüntü işleme",
+    "penrose": "Penrose karoları",
+    "geogebra": "GeoGebra"
+  },
+  "loading": {
+    "title": "Görüntü işleniyor",
+    "cancel": "İptal",
+    "stage": "Aşama {current} / {total}"
+  },
+  "stages": {
+    "decode": "Görüntü doğrulanıyor ve çözümleniyor",
+    "edges": "Kenarlar algılanıyor",
+    "contours": "Dış çizgiler izleniyor",
+    "regions": "Bölgeler ayrılıyor",
+    "tiles": "Penrose karoları seçiliyor",
+    "geometry": "Geometri hazırlanıyor",
+    "script": "GeoGebra betiği oluşturuluyor"
+  },
+  "results": {
+    "title": "Penrose kompozisyonu",
+    "original": "Orijinal görüntü",
+    "preview": "P3 önizlemesi",
+    "script": "GeoGebra JavaScript",
+    "instructions": "Bu betiği GeoGebra Classic düğmesinin Tıklanınca → JavaScript düzenleyicisine yapıştırın. Kompozisyonun yalnızca bir kısmı çizilirse devam etmek için GeoGebra düğmesine tekrar tıklayın.",
+    "copy": "JavaScript’i kopyala",
+    "copied": "Kopyalandı",
+    "export": ".js indir",
+    "another": "Başka görüntü işle",
+    "reprocess": "Görüntüyü yeniden işle",
+    "automatic": "Otomatik ayarlar · Bulanıklık {blur} · Hassasiyet {sensitivity} · Eşikler {low} / {high}"
+  },
+  "stats": {
+    "regions": "Bölgeler",
+    "tiles": "Karolar",
+    "thin": "İnce",
+    "thick": "Kalın",
+    "duration": "Süre",
+    "bytes": "Betik boyutu",
+    "ms": "{value} ms",
+    "kb": "{value} kB"
+  },
+  "warnings": {
+    "lowerDetail": "Karo sınırına uymak için bölme derinliği {depth} düzeyine indirildi."
+  },
+  "errors": {
+    "format": "Bir PNG veya JPEG görüntüsü seçin.",
+    "signature": "Dosyanın içeriği uzantısıyla eşleşmiyor.",
+    "corrupt": "Görüntü başlığı hasarlı veya eksik.",
+    "size": "Dosya {size} MB sınırını aşıyor.",
+    "dimensions": "Görüntü {pixels} megapiksel sınırını aşıyor.",
+    "decode": "Tarayıcı bu görüntüyü çözümleyemedi. PNG veya JPEG olarak tekrar kaydetmeyi deneyin.",
+    "noEdges": "Kenar bulunamadı. Kontrastı daha yüksek bir görüntü deneyin veya kenar hassasiyetini ayarlayın.",
+    "noGeometry": "Eşleşen karo yok. Daha küçük karolar, daha kalın kenarlar veya daha az filtreleme deneyin.",
+    "limit": "Kompozisyon karo sınırını aşıyor. Sınırı artırın veya daha büyük karolar kullanın.",
+    "worker": "Görüntü işleme beklenmedik şekilde durdu. İşçi tuvali desteği olan bir tarayıcıda yeniden deneyin.",
+    "script": "GeoGebra betiği oluşturulamadı.",
+    "clipboard": "Panoya erişilemedi. Betiği seçip elle kopyalayabilirsiniz.",
+    "export": "Betik indirmesi başlatılamadı."
+  },
+  "fields": {
+    "resolution": {
+      "label": "İşleme çözünürlüğü",
+      "help": "Piksel cinsinden en uzun kenar."
+    },
+    "blur": {
+      "label": "Gauss bulanıklığı",
+      "help": "Piksel cinsinden yumuşatma katsayısı."
+    },
+    "sensitivity": {
+      "label": "Kenar hassasiyeti",
+      "help": "Gradyan gücüne uygulanan çarpan."
+    },
+    "low": {
+      "label": "Düşük eşik",
+      "help": "Bu değerin üzerindeki zayıf gradyanlar güçlü kenarlara bağlanabilir."
+    },
+    "high": {
+      "label": "Yüksek eşik",
+      "help": "Bu değerin üzerindeki gradyanlar kenarları başlatır."
+    },
+    "contourSize": {
+      "label": "Minimum dış çizgi boyutu",
+      "help": "Filtre açıkken minimum bağlı kenar pikseli."
+    },
+    "simplify": {
+      "label": "Dış çizgi sadeleştirme",
+      "help": "Piksel cinsinden en büyük sadeleştirme hatası."
+    },
+    "regionArea": {
+      "label": "Minimum bölge alanı",
+      "help": "Filtre açıkken minimum kapalı alan, piksel cinsinden."
+    },
+    "filter": {
+      "label": "Küçük kusurları filtrele",
+      "help": "Dış çizgi ve bölge boyutu filtrelerini uygular."
+    },
+    "thickness": {
+      "label": "Kenar kalınlığı",
+      "help": "Dış çizgiden piksel cinsinden temel mesafe."
+    },
+    "depth": {
+      "label": "Bölme derinliği",
+      "help": "Robinson üçgeni küçültme turu sayısı."
+    },
+    "tileScale": {
+      "label": "Karo ölçeği",
+      "help": "Hedef karo kenarını belirler. Kapsama daha büyük karolar gerektirebilir."
+    },
+    "maxTiles": {
+      "label": "Maksimum karo sayısı",
+      "help": "Sınır aşılırsa bölme derinliği azaltılır."
+    },
+    "tolerance": {
+      "label": "Sınır toleransı",
+      "help": "Dış çizgi mesafesine karo kenarının bir oranını ekler."
+    },
+    "edges": {
+      "label": "Kenarları göster",
+      "help": "Merkezi açık ve kapalı dış çizgilere yakın karoları ekler."
+    },
+    "interiors": {
+      "label": "Kapalı bölgeleri doldur",
+      "help": "Merkezi kapalı ön plan bölgelerinde olan karoları ekler."
+    },
+    "coordinateScale": {
+      "label": "Koordinat ölçeği",
+      "help": "GeoGebra birimi cinsinden görüntünün uzun kenarı."
+    },
+    "batch": {
+      "label": "Çizim grubu boyutu",
+      "help": "Grup veya zamanlayıcısız tıklama başına maksimum çokgen."
+    },
+    "delay": {
+      "label": "Çizim grubu gecikmesi",
+      "help": "Planlanan gruplar arasındaki milisaniye."
+    },
+    "border": {
+      "label": "Çokgen kenar kalınlığı",
+      "help": "GeoGebra çizgi kalınlığı değeri."
+    },
+    "opacity": {
+      "label": "Çokgen dolgu opaklığı",
+      "help": "Sıfır saydam, bir opaktır."
+    },
+    "points": {
+      "label": "Yardımcı noktaları göster",
+      "help": "Karo köşelerindeki oluşturma noktalarını gösterir."
+    },
+    "prefix": {
+      "label": "Nesne adı öneki",
+      "help": "Harfle başlayan 1–12 ASCII harf veya rakam."
+    },
+    "auto": {
+      "label": "Otomatik görüntü ayarları",
+      "help": "Bulanıklığı, hassasiyeti ve iki kenar eşiğini seçmek için her fotoğrafı analiz eder. Bu değerleri elle seçmek için kapatın."
+    }
+  }
+}

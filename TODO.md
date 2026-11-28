@@ -2,7 +2,7 @@
 
 - [x] Project initialization
 - [ ] Solitude interface and themes
-- [ ] Configuration and locale discovery
+- [x] Configuration and locale discovery
 - [ ] Image validation, Canny and worker lifecycle
 - [ ] Contour geometry and segmentation
 - [ ] P3 rhombus generation and assignment

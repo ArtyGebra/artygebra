@@ -1,0 +1,183 @@
+{
+  "meta": {
+    "name": "English"
+  },
+  "app": {
+    "name": "ArtyGebra",
+    "description": "Turn images into Penrose tilings for GeoGebra.",
+    "privacy": "Processed on this device",
+    "format": "P3 Penrose · GeoGebra"
+  },
+  "upload": {
+    "title": "Image to Penrose",
+    "hint": "Drop, paste, or choose an image.",
+    "button": "Select image",
+    "limits": "PNG / JPG / JPEG · up to {size} MB"
+  },
+  "settings": {
+    "title": "Settings",
+    "close": "Close settings",
+    "reset": "Restore defaults",
+    "appearance": "Appearance",
+    "theme": "Theme",
+    "dark": "Dark",
+    "light": "Light",
+    "language": "Language",
+    "image": "Image processing",
+    "penrose": "Penrose tiles",
+    "geogebra": "GeoGebra"
+  },
+  "loading": {
+    "title": "Processing image",
+    "cancel": "Cancel",
+    "stage": "Stage {current} of {total}"
+  },
+  "stages": {
+    "decode": "Validating and decoding image",
+    "edges": "Detecting edges",
+    "contours": "Tracing contours",
+    "regions": "Segmenting regions",
+    "tiles": "Selecting Penrose tiles",
+    "geometry": "Preparing geometry",
+    "script": "Generating GeoGebra script"
+  },
+  "results": {
+    "title": "Penrose composition",
+    "original": "Original image",
+    "preview": "P3 preview",
+    "script": "GeoGebra JavaScript",
+    "instructions": "Paste this script into a GeoGebra Classic button’s On Click → JavaScript editor. If only part of the composition renders, click the GeoGebra button again to continue.",
+    "copy": "Copy JavaScript",
+    "copied": "Copied",
+    "export": "Download .js",
+    "another": "Process another image",
+    "reprocess": "Reprocess image",
+    "automatic": "Auto settings · Blur {blur} · Sensitivity {sensitivity} · Thresholds {low} / {high}"
+  },
+  "stats": {
+    "regions": "Regions",
+    "tiles": "Tiles",
+    "thin": "Thin",
+    "thick": "Thick",
+    "duration": "Duration",
+    "bytes": "Script size",
+    "ms": "{value} ms",
+    "kb": "{value} kB"
+  },
+  "warnings": {
+    "lowerDetail": "Subdivision depth was reduced to {depth} to fit the tile limit."
+  },
+  "errors": {
+    "format": "Choose a PNG or JPEG image.",
+    "signature": "The file contents do not match its extension.",
+    "corrupt": "The image header is damaged or incomplete.",
+    "size": "The file exceeds the {size} MB limit.",
+    "dimensions": "The image exceeds the {pixels} megapixel limit.",
+    "decode": "The browser could not decode this image. Try saving it again as PNG or JPEG.",
+    "noEdges": "No edges detected. Try a higher-contrast image or adjust edge sensitivity.",
+    "noGeometry": "No tiles matched. Try smaller tiles, thicker edges, or less artifact filtering.",
+    "limit": "The composition exceeds the tile limit. Increase the limit or use larger tiles.",
+    "worker": "Image processing stopped unexpectedly. Try again in a browser with worker canvas support.",
+    "script": "The GeoGebra script could not be generated.",
+    "clipboard": "Clipboard access failed. You can select and copy the script manually.",
+    "export": "The script download could not be started."
+  },
+  "fields": {
+    "resolution": {
+      "label": "Processing resolution",
+      "help": "Maximum long side in pixels."
+    },
+    "blur": {
+      "label": "Gaussian blur",
+      "help": "Smoothing radius factor in pixels."
+    },
+    "sensitivity": {
+      "label": "Edge sensitivity",
+      "help": "Multiplier applied to gradient strength."
+    },
+    "low": {
+      "label": "Low threshold",
+      "help": "Weak gradients above this value can join strong edges."
+    },
+    "high": {
+      "label": "High threshold",
+      "help": "Gradients above this value seed edges."
+    },
+    "contourSize": {
+      "label": "Minimum contour size",
+      "help": "Minimum connected edge pixels when filtering is enabled."
+    },
+    "simplify": {
+      "label": "Contour simplification",
+      "help": "Maximum simplification error in pixels."
+    },
+    "regionArea": {
+      "label": "Minimum region area",
+      "help": "Minimum enclosed pixel area when filtering is enabled."
+    },
+    "filter": {
+      "label": "Filter small artifacts",
+      "help": "Apply both contour and region size filters."
+    },
+    "thickness": {
+      "label": "Edge thickness",
+      "help": "Base distance from a contour in pixels."
+    },
+    "depth": {
+      "label": "Subdivision depth",
+      "help": "Number of Robinson triangle deflations."
+    },
+    "tileScale": {
+      "label": "Tile scale",
+      "help": "Sets the target tile edge length. Coverage can require larger tiles."
+    },
+    "maxTiles": {
+      "label": "Maximum tile count",
+      "help": "Reduce subdivision depth if this limit is exceeded."
+    },
+    "tolerance": {
+      "label": "Boundary tolerance",
+      "help": "Adds a fraction of one tile edge to the contour distance."
+    },
+    "edges": {
+      "label": "Represent edges",
+      "help": "Include tiles centered near open and closed contours."
+    },
+    "interiors": {
+      "label": "Fill closed regions",
+      "help": "Include tiles centered inside enclosed foreground regions."
+    },
+    "coordinateScale": {
+      "label": "Coordinate scale",
+      "help": "Long side of the image in GeoGebra units."
+    },
+    "batch": {
+      "label": "Rendering batch size",
+      "help": "Maximum polygons created per batch or timerless click."
+    },
+    "delay": {
+      "label": "Rendering batch delay",
+      "help": "Milliseconds between scheduled batches."
+    },
+    "border": {
+      "label": "Polygon border thickness",
+      "help": "Line thickness in GeoGebra units."
+    },
+    "opacity": {
+      "label": "Polygon fill opacity",
+      "help": "Zero is transparent and one is opaque."
+    },
+    "points": {
+      "label": "Show auxiliary points",
+      "help": "Display the construction points at tile corners."
+    },
+    "prefix": {
+      "label": "Object name prefix",
+      "help": "1–12 ASCII letters or digits, beginning with a letter."
+    },
+    "auto": {
+      "label": "Automatic image settings",
+      "help": "Analyze each photo to choose blur, sensitivity, and both edge thresholds. Turn this off to set those values yourself."
+    }
+  }
+}
