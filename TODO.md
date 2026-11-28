@@ -9,5 +9,11 @@
 - [x] GeoGebra generation and repeat execution
 - [x] Performance and results
 - [x] Docker deployment files and GitHub Actions configuration
-- [ ] Documentation and verification
+- [x] Documentation, Chrome functional verification, and numeric geometry checks
 - [ ] Future features: color, formats, mobile design, presets, history and backend
+
+## Compatibility and deployment verification
+
+- [x] GeoGebra Classic Web On Click script and timerless batches
+- [ ] GeoGebra Classic Desktop in an installed application
+- [ ] Docker build and health check with a Docker daemon
