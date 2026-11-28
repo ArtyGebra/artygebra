@@ -4,7 +4,7 @@
 - [ ] Solitude interface and themes
 - [x] Configuration and locale discovery
 - [ ] Image validation, Canny and worker lifecycle
-- [ ] Contour geometry and segmentation
+- [x] Contour geometry and segmentation
 - [ ] P3 rhombus generation and assignment
 - [ ] GeoGebra generation and repeat execution
 - [ ] Performance and results
