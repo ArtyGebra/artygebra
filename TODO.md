@@ -5,7 +5,7 @@
 - [x] Configuration and locale discovery
 - [ ] Image validation, Canny and worker lifecycle
 - [x] Contour geometry and segmentation
-- [ ] P3 rhombus generation and assignment
+- [x] P3 rhombus generation and assignment
 - [ ] GeoGebra generation and repeat execution
 - [ ] Performance and results
 - [ ] Docker deployment and CI
