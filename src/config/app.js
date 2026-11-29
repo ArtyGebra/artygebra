@@ -1,7 +1,8 @@
 export const app = {
   name: 'ArtyGebra',
   language: 'en',
-  theme: 'dark',
+  theme: 'plexus',
+  mode: 'dark',
   storageKey: 'artygebra.preferences.v1',
   formats: { png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg' },
   maxBytes: 20 * 1024 ** 2,

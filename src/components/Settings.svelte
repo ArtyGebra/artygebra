@@ -44,6 +44,13 @@
       <label>
         {$translate('settings.theme')}
         <select value={$preferences.theme} onchange={event => update('theme', event.currentTarget.value)}>
+          <option value="plexus">{$translate('settings.plexus')}</option>
+          <option value="solitude">{$translate('settings.solitude')}</option>
+        </select>
+      </label>
+      <label>
+        {$translate('settings.brightness')}
+        <select value={$preferences.mode} onchange={event => update('mode', event.currentTarget.value)}>
           <option value="dark">{$translate('settings.dark')}</option>
           <option value="light">{$translate('settings.light')}</option>
         </select>

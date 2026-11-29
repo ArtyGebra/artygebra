@@ -1,7 +1,7 @@
 # Development checklist
 
 - [x] Project initialization
-- [x] Solitude interface and themes
+- [x] Solitude and Minimal Plexus interfaces, theme and brightness selection
 - [x] Configuration and locale discovery
 - [x] Image validation, Canny and worker lifecycle
 - [x] Contour geometry and segmentation

@@ -45,14 +45,18 @@ Copy `.env.example` to `.env` to override the local defaults. Use a numeric port
 | --- | --- | --- |
 | Development port | 5173 | `DEV_PORT`, read by Vite when it starts |
 | Published container port | 8080 | `APP_PORT`, interpolated by Compose at runtime |
-| App name, locale and theme | ArtyGebra, English, dark | `src/config/app.js` |
+| App name, locale, theme and brightness | ArtyGebra, English, Minimal Plexus, dark | `src/config/app.js` |
 | Upload formats and limits | PNG, JPG, JPEG, 20 MiB, 24 megapixels | `src/config/app.js` |
 | Export filename | artygebra-output.js | `src/config/app.js` |
 
 Vite bundles application defaults at build time. Compose can change the host port without rebuilding the application assets. Preferences override compatible application defaults and can be restored from Settings.
 
+The interface ships two themes, Minimal Plexus (the default) and Solitude, each available in dark and light brightness. Solitude keeps the original monospace, dotted-grid look with softly rounded controls; Minimal Plexus uses a humanist sans and serif with a constellation motif over warm paper or charcoal. Style tokens, motifs and the corner radius live together in `src/styles/global.css`, keyed by the `data-theme` and `data-mode` attributes on the root element.
+
 | Preference | Default | Valid values |
 | --- | --- | --- |
+| Theme | Minimal Plexus | Minimal Plexus or Solitude |
+| Brightness | Dark | Dark or light |
 | Automatic image settings | On | On or off |
 | Processing resolution | 640 px | 128–1280 px on the long side |
 | Gaussian sigma | 1.2 px | 0–4 px |
@@ -115,4 +119,4 @@ Copy `src/locales/en.json` to `src/locales/<language-tag>.json`, for example `de
 
 ## License
 
-ArtyGebra is licensed under GPL-3.0-only. See [LICENSE](LICENSE). Bundled JetBrains Mono is distributed under the [SIL Open Font License 1.1](public/fonts/OFL.txt). npm dependencies retain their respective licenses.
+ArtyGebra is licensed under GPL-3.0-only. See [LICENSE](LICENSE). Bundled JetBrains Mono is distributed under the [SIL Open Font License 1.1](public/fonts/OFL.txt); bundled Hanken Grotesk and Newsreader carry their own [OFL 1.1](public/fonts/hanken-grotesk-OFL.txt) [licenses](public/fonts/newsreader-OFL.txt). npm dependencies retain their respective licenses.
