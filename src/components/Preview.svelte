@@ -7,10 +7,10 @@
     if (!canvas) return;
     const { tiles, width, height } = result;
     const context = canvas.getContext('2d');
-    context.fillStyle = '#f0eee8';
+    context.fillStyle = '#f5f5f5';
     context.fillRect(0, 0, width, height);
     context.lineWidth = 0.55;
-    context.strokeStyle = '#2b2b29';
+    context.strokeStyle = '#2b2b2b';
     for (const { vertices, edge, type } of tiles) {
       context.beginPath();
       context.moveTo(...vertices[0]);

@@ -51,7 +51,7 @@ Copy `.env.example` to `.env` to override the local defaults. Use a numeric port
 
 Vite bundles application defaults at build time. Compose can change the host port without rebuilding the application assets. Preferences override compatible application defaults and can be restored from Settings.
 
-The interface ships two themes, Minimal Plexus (the default) and Solitude, each available in dark and light brightness. Solitude keeps the original monospace, dotted-grid look with softly rounded controls; Minimal Plexus uses a humanist sans and serif with a constellation motif over warm paper or charcoal. Style tokens, motifs and the corner radius live together in `src/styles/global.css`, keyed by the `data-theme` and `data-mode` attributes on the root element.
+The interface ships two themes, Minimal Plexus (the default) and Solitude, each available in dark and light brightness. Solitude keeps the original monospace, dotted-grid look with softly rounded controls; Minimal Plexus uses a humanist sans and serif with a constellation motif over a monochrome white or black canvas. Style tokens, motifs and the corner radius live together in `src/styles/global.css`, keyed by the `data-theme` and `data-mode` attributes on the root element.
 
 | Preference | Default | Valid values |
 | --- | --- | --- |
